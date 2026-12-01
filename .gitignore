@@ -1,0 +1,7 @@
+# Python 运行产物
+__pycache__/
+*.py[cod]
+
+# 生成的报告与截图（运行 main.py --html 可随时重新生成）
+*.html
+shots/
